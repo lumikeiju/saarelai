@@ -1,7 +1,7 @@
 meta
 {
     title: "Typo Fixer";
-    version: "1.2_2026-10-11";
+    version: "1.2_2026-12-06";
     description: "Validator rules suggesting typo fixes";
     author: "Lumikeiju";
     link: "https://github.com/lumikeiju/saarelai/blob/main/validators/typo-fixer/typo-fixer.validator.mapcss";
@@ -9,15 +9,31 @@ meta
     min-josm-version: 19369;
 }
 
-*["healthcare:specialty"] {
+*["healthcare:specialty"][!"healthcare:speciality"] {
     throwError: "Change healthcare:specialty to healthcare:speciality?";
     fixChangeKey: "healthcare:specialty=>healthcare:speciality";
     group: "Typo Fixer";
 }
 
-*[/.*/ =~ /^seperate$/] {
-    throwError: "Change value '{0.value}' to 'separate' for key '{0.key}'?";
-    fixRemove: "{0.key}";
+*["healthcare:specialty"]["healthcare:speciality"] {
+    throwWarning: "Compare healthcare:specialty with the existing healthcare:speciality before replacing it.";
+    group: "Typo Fixer";
+}
+
+*["sidewalk"="seperate"],
+*["sidewalk:left"="seperate"],
+*["sidewalk:right"="seperate"],
+*["sidewalk:both"="seperate"],
+*["cycleway"="seperate"],
+*["cycleway:left"="seperate"],
+*["cycleway:right"="seperate"],
+*["cycleway:both"="seperate"] {
+    throwError: "Change value 'seperate' to 'separate' for key '{0.key}'?";
     fixAdd: "{0.key}=separate";
+    group: "Typo Fixer";
+}
+
+*[/^(?!(sidewalk|cycleway)(:(left|right|both))?$).+$/ =~ /^seperate$/] {
+    throwWarning: "Review the value 'seperate'; change it to 'separate' if appropriate for this tag.";
     group: "Typo Fixer";
 }
