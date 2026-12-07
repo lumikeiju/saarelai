@@ -1,20 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<presets xmlns="http://josm.openstreetmap.de/tagging-preset-1.0" version="1.0_2026-10-11">
+<presets xmlns="http://josm.openstreetmap.de/tagging-preset-1.0" version="1.0_2026-12-06">
   <group name="LGBTQ+">
     <!-- Node/Way/Area/Relation: LGBTQ+ -->
     <item name="LGBTQ+" type="node,way,closedway,relation">
-      <label text="Specify details about the level of LGBTQ+-friendliness of a feature and related signage." />
-      <combo key="lgbtq" text="LGBTQ+" values="only,primary,welcome,no" default="welcome" editable="false" />
-      <check key="lgbtq:signed" text="LGBTQ+ Sign/Flag/Sticker/Message Displayed" default="on" />
-      <text key="source:lgbtq" text="Source details / URL" default="" />
-      <combo key="lgbtq:lesbian" text="LGBTQ+ (Lesbian)" values="only,primary,welcome,no" default="" editable="false" />
-      <combo key="lgbtq:gay" text="LGBTQ+ (Gay)" values="only,primary,welcome,no" default="" editable="false" />
-      <combo key="lgbtq:bi" text="LGBTQ+ (Bisexual)" values="only,primary,welcome,no" default="" editable="false" />
-      <combo key="lgbtq:trans" text="LGBTQ+ (Transgender)" values="only,primary,welcome,no" default="" editable="false" />
-      <combo key="lgbtq:queer" text="LGBTQ+ (Queer)" values="only,primary,welcome,no" default="" editable="false" />
-      <combo key="lgbtq:non_binary" text="LGBTQ+ (Non-binary)" values="only,primary,welcome,no" default="" editable="false" />
-      <combo key="lgbtq:women" text="LGBTQ+ (Women)" values="only,primary,welcome,no" default="" editable="false" />
-      <combo key="lgbtq:men" text="LGBTQ+ (Men)" values="only,primary,welcome,no" default="" editable="false" />
+      <label text="Record only verifiable access, audience, or signage." />
+      <combo key="lgbtq" text="LGBTQ+" values="only,primary,welcome,no" editable="false" />
+      <check key="lgbtq:signed" text="LGBTQ+ Sign/Flag/Sticker/Message Displayed" />
+      <text key="source:lgbtq" text="Source details / URL" />
+      <combo key="lgbtq:lesbian" text="Lesbian women or woman-adjacent people" values="only,primary,welcome,no" editable="false" />
+      <combo key="lgbtq:gay" text="Gay men or man-adjacent people" values="only,primary,welcome,no" editable="false" />
+      <combo key="lgbtq:bisexual" text="Bisexual people" values="only,primary,welcome,no" editable="false" />
+      <combo key="lgbtq:transgender" text="Transgender people" values="only,primary,welcome,no" editable="false" />
+      <combo key="lgbtq:queer" text="Queer people" values="only,primary,welcome,no" editable="false" />
+      <space />
+      <label text="Gender-specific access or service" />
+      <combo key="female" text="Women" values="only,primary,yes,no" editable="false" />
+      <combo key="male" text="Men" values="only,primary,yes,no" editable="false" />
+      <combo key="non_binary" text="Non-binary people" values="only,primary,welcome,no" editable="false" />
+      <combo key="female:transgender" text="Transgender women" values="yes,primary,no" editable="false" />
+      <combo key="male:transgender" text="Transgender men" values="yes,primary,no" editable="false" />
+      <link href="https://wiki.openstreetmap.org/wiki/Proposal:Lgbtq%3D*_Revision#Tagging" />
     </item>
   </group>
 </presets>
