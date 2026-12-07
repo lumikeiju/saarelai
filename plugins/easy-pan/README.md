@@ -4,7 +4,7 @@
 
 Easy Pan is a JOSM plugin that reduces repetitive input while mapping.
 
-Hold the activation key (recommended: `shift` or `space`) over the map and move the pointer relative to its activation position to pan the map, with speed scaling by the pointer displacement.
+Select **Easy Pan** in the map-mode toolbar. Hold the activation key (`Space` by default), then move the pointer away from where you started to pan faster. Set an optional mode shortcut in **Keyboard Shortcuts**.
 
 https://github.com/user-attachments/assets/41e61ec2-f824-4251-9454-098142987077
 

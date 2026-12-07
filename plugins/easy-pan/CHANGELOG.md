@@ -5,7 +5,10 @@
 
 All notable changes to Easy Pan are documented here, using the [Keep a Changelog](https://keepachangelog.com/) format, [Semantic Versioning](https://semver.org/), and [Conventional Commits](https://www.conventionalcommits.org/).
 
-## Unreleased
+## v1.0.1 (2026-12-06)
+
+- Keep `P` available for JOSM's Split Way action.
+- Bundle the GPL license texts in the plugin JAR.
 
 ## v1.0.0 (2026-10-11)
 
