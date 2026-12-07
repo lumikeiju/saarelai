@@ -11,6 +11,8 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## Unreleased
 
+- Bundle the GPL license texts in the plugin JAR.
+
 ## v1.0.0 (2026-10-11)
 
 ### Changed

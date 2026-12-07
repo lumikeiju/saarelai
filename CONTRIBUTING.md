@@ -36,3 +36,5 @@ Configure GitHub environments named `beta` and `stable`; these are separate from
 ## Licensing and attribution
 
 Preserve the license and attribution notices of every component and bundled dependency. Do not add a repository-wide license to component files; see [LICENSES.md](LICENSES.md) for the repository's licensing policy.
+
+CI runs `reuse lint` on branch pushes except `beta` and `stable`, and on pull requests to `main`. To run it locally, install `reuse[charset-normalizer]` in an isolated Python environment and run `reuse lint` from the repository root. Give new files accurate SPDX notices or cover them in [REUSE.toml](REUSE.toml); check that third-party files do not inherit a component's default license.
