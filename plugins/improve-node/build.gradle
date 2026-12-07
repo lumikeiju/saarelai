@@ -27,6 +27,12 @@ josm {
 def distributableJarName = 'improve-node.jar'
 def localDevelopmentJarName = 'improve-node-dev.jar'
 
+tasks.named('jar') {
+    into('META-INF') {
+        from('LICENSE', 'gpl-2.0.txt', 'gpl-3.0.txt', '../../LICENSES/CC0-1.0.txt')
+    }
+}
+
 tasks.named('dist') {
     destinationDirectory.set(layout.buildDirectory.dir('plugin-dist-internal'))
 }
