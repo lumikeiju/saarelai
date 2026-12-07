@@ -46,7 +46,7 @@ public final class EasyPanMapMode extends MapMode
         super(tr("Easy Pan"), "easypan",
                 tr("Pan the map from pointer displacement while holding the activation key"),
                 Shortcut.registerShortcut("mapmode:easypan",
-                        tr("Mode: {0}", tr("Easy Pan")), KeyEvent.VK_P, Shortcut.DIRECT),
+                        tr("Mode: {0}", tr("Easy Pan")), KeyEvent.VK_UNDEFINED, Shortcut.NONE),
                 Cursor.getPredefinedCursor(Cursor.MOVE_CURSOR));
         motionTimer = new Timer(TIMER_DELAY_MS, e -> updateMotion());
         motionTimer.setCoalesce(true);

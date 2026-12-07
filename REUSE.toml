@@ -1,0 +1,63 @@
+version = 1
+
+[[annotations]]
+path = [
+    ".agents/**",
+    ".editorconfig",
+    ".github/**",
+    ".gitignore",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "LICENSES.md",
+    "README.md",
+    "catalog/**",
+    "repository-open-graph-template.png",
+    "resources/main.png",
+    "scripts/**",
+]
+SPDX-FileCopyrightText = "Lumikeiju and Saarelai contributors"
+SPDX-License-Identifier = "LicenseRef-No-Grant"
+
+[[annotations]]
+path = ["presets/**", "styles/tiger-stripes/**", "validators/**"]
+SPDX-FileCopyrightText = "Lumikeiju and Saarelai contributors"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = ["plugins/arkki-snappi/**", "plugins/easy-pan/**", "plugins/improve-node/**"]
+SPDX-FileCopyrightText = "Lumikeiju and Saarelai contributors"
+SPDX-License-Identifier = "GPL-2.0-or-later"
+
+# Specific exceptions follow the component defaults. Gradle's launch scripts
+# already carry their own notices.
+[[annotations]]
+path = "plugins/*/gradle/wrapper/gradle-wrapper.jar"
+SPDX-FileCopyrightText = "Gradle wrapper contributors"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = "plugins/*/gpl-2.0.txt"
+precedence = "override"
+SPDX-FileCopyrightText = "1989, 1991 Free Software Foundation, Inc."
+SPDX-License-Identifier = "LicenseRef-FSF-Verbatim-License-Text"
+
+[[annotations]]
+path = "plugins/*/gpl-3.0.txt"
+precedence = "override"
+SPDX-FileCopyrightText = "2007 Free Software Foundation, Inc."
+SPDX-License-Identifier = "LicenseRef-FSF-Verbatim-License-Text"
+
+[[annotations]]
+path = [
+    "plugins/improve-node/images/mapmode/improvenode.svg",
+    "plugins/improve-node/images/mapmode/improvenode.png",
+    "plugins/improve-node/images/mapmode/improvenode@2x.png",
+]
+SPDX-FileCopyrightText = "Lumikeiju and JOSM contributors"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "plugins/improve-node/improve-node.mp4"
+SPDX-FileCopyrightText = "Lumikeiju (recording)"
+SPDX-License-Identifier = "GPL-2.0-or-later AND LicenseRef-Third-Party-Imagery"

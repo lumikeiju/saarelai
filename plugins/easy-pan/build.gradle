@@ -29,6 +29,12 @@ josm {
 def distributableJarName = 'easy-pan.jar'
 def localDevelopmentJarName = 'easy-pan-dev.jar'
 
+tasks.named('jar') {
+    into('META-INF') {
+        from('LICENSE', 'gpl-2.0.txt', 'gpl-3.0.txt')
+    }
+}
+
 tasks.named('dist') {
     destinationDirectory.set(layout.buildDirectory.dir('plugin-dist-internal'))
 }

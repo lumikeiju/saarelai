@@ -1,7 +1,7 @@
 meta
 {
 	title: "Contact Prefix";
-	version: "1.1_2026-10-11";
+	version: "1.1_2026-12-06";
 	description: "Validator rules suggesting contact prefix";
 	author: "Lumikeiju";
 	link: "https://github.com/lumikeiju/saarelai/blob/main/validators/contact-prefix/contact-prefix.validator.mapcss";
@@ -9,134 +9,160 @@ meta
 	min-josm-version: 19160;
 }
 
-*["phone"] {
+*["phone"][!"contact:phone"] {
 	throwWarning: "Change phone to contact:phone?";
 	fixChangeKey: "phone=>contact:phone";
 	group: "Contact Prefix";
 }
 
-*["mobile"] {
+*["mobile"][!"contact:mobile"] {
 	throwWarning: "Change mobile to contact:mobile?";
 	fixChangeKey: "mobile=>contact:mobile";
 	group: "Contact Prefix";
 }
 
-*["sms"] {
+*["sms"][!"contact:sms"] {
 	throwWarning: "Change sms to contact:sms?";
 	fixChangeKey: "sms=>contact:sms";
 	group: "Contact Prefix";
 }
 
-*["tty"] {
+*["tty"][!"contact:tty"] {
 	throwWarning: "Change tty to contact:tty?";
 	fixChangeKey: "tty=>contact:tty";
 	group: "Contact Prefix";
 }
 
-*["fax"] {
+*["fax"][!"contact:fax"] {
 	throwWarning: "Change fax to contact:fax?";
 	fixChangeKey: "fax=>contact:fax";
 	group: "Contact Prefix";
 }
 
-*["email"] {
+*["email"][!"contact:email"] {
 	throwWarning: "Change email to contact:email?";
 	fixChangeKey: "email=>contact:email";
 	group: "Contact Prefix";
 }
 
-*["website"]["type"!="route"]["type"!="route_master"] {
+*["website"][!"contact:website"]["type"!="route"]["type"!="route_master"] {
 	throwWarning: "Change website to contact:website?";
 	fixChangeKey: "website=>contact:website";
     group: "Contact Prefix";
 }
 
-*["yelp"] {
+*["yelp"][!"contact:yelp"] {
 	throwWarning: "Change yelp to contact:yelp?";
 	fixChangeKey: "yelp=>contact:yelp";
 	group: "Contact Prefix";
 	}
 
-*["tripadvisor"] {
+*["tripadvisor"][!"contact:tripadvisor"] {
 	throwWarning: "Change tripadvisor to contact:tripadvisor?";
 	fixChangeKey: "tripadvisor=>contact:tripadvisor";
 	group: "Contact Prefix";
 }
 
-*["linkedin"] {
+*["linkedin"][!"contact:linkedin"] {
 	throwWarning: "Change linkedin to contact:linkedin?";
 	fixChangeKey: "linkedin=>contact:linkedin";
 	group: "Contact Prefix";
 }
 
-*["facebook"] {
+*["facebook"][!"contact:facebook"] {
 	throwWarning: "Change facebook to contact:facebook?";
 	fixChangeKey: "facebook=>contact:facebook";
 	group: "Contact Prefix";
 }
 
-*["instagram"] {
+*["instagram"][!"contact:instagram"] {
 	throwWarning: "Change instagram to contact:instagram?";
 	fixChangeKey: "instagram=>contact:instagram";
 	group: "Contact Prefix";
 }
 
-*["twitter"] {
+*["twitter"][!"contact:twitter"] {
 	throwWarning: "Change twitter to contact:twitter?";
 	fixChangeKey: "twitter=>contact:twitter";
 	group: "Contact Prefix";
 }
 
-*["youtube"] {
+*["youtube"][!"contact:youtube"] {
 	throwWarning: "Change youtube to contact:youtube?";
 	fixChangeKey: "youtube=>contact:youtube";
 	group: "Contact Prefix";
 }
 
-*["telegram"] {
+*["telegram"][!"contact:telegram"] {
 	throwWarning: "Change telegram to contact:telegram?";
 	fixChangeKey: "telegram=>contact:telegram";
 	group: "Contact Prefix";
 }
 
-*["whatsapp"] {
+*["whatsapp"][!"contact:whatsapp"] {
 	throwWarning: "Change whatsapp to contact:whatsapp?";
 	fixChangeKey: "whatsapp=>contact:whatsapp";
 	group: "Contact Prefix";
 }
 
-*["viber"] {
+*["viber"][!"contact:viber"] {
 	throwWarning: "Change viber to contact:viber?";
 	fixChangeKey: "viber=>contact:viber";
 	group: "Contact Prefix";
 }
 
-*["skype"] {
+*["skype"][!"contact:skype"] {
 	throwWarning: "Change skype to contact:skype?";
 	fixChangeKey: "skype=>contact:skype";
 	group: "Contact Prefix";
 }
 
-*["foursquare"] {
+*["foursquare"][!"contact:foursquare"] {
 	throwWarning: "Change foursquare to contact:foursquare?";
 	fixChangeKey: "foursquare=>contact:foursquare";
 	group: "Contact Prefix";
 }
 
-*["pinterest"] {
+*["pinterest"][!"contact:pinterest"] {
 	throwWarning: "Change pinterest to contact:pinterest?";
 	fixChangeKey: "pinterest=>contact:pinterest";
 	group: "Contact Prefix";
 }
 
-*["tiktok"] {
+*["tiktok"][!"contact:tiktok"] {
 	throwWarning: "Change tiktok to contact:tiktok?";
 	fixChangeKey: "tiktok=>contact:tiktok";
 	group: "Contact Prefix";
 }
 
-*["mastodon"] {
+*["mastodon"][!"contact:mastodon"] {
 	throwWarning: "Change mastodon to contact:mastodon?";
 	fixChangeKey: "mastodon=>contact:mastodon";
+	group: "Contact Prefix";
+}
+
+*["phone"]["contact:phone"],
+*["mobile"]["contact:mobile"],
+*["sms"]["contact:sms"],
+*["tty"]["contact:tty"],
+*["fax"]["contact:fax"],
+*["email"]["contact:email"],
+*["website"]["contact:website"]["type"!="route"]["type"!="route_master"],
+*["yelp"]["contact:yelp"],
+*["tripadvisor"]["contact:tripadvisor"],
+*["linkedin"]["contact:linkedin"],
+*["facebook"]["contact:facebook"],
+*["instagram"]["contact:instagram"],
+*["twitter"]["contact:twitter"],
+*["youtube"]["contact:youtube"],
+*["telegram"]["contact:telegram"],
+*["whatsapp"]["contact:whatsapp"],
+*["viber"]["contact:viber"],
+*["skype"]["contact:skype"],
+*["foursquare"]["contact:foursquare"],
+*["pinterest"]["contact:pinterest"],
+*["tiktok"]["contact:tiktok"],
+*["mastodon"]["contact:mastodon"] {
+	throwWarning: "Compare existing contact:* tags with their unprefixed counterparts before replacing either value.";
 	group: "Contact Prefix";
 }

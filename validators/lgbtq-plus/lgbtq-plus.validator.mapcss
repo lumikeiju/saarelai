@@ -1,0 +1,53 @@
+meta
+{
+    title: "LGBTQ+ Tagging";
+    version: "1.0_2026-12-06";
+    description: "Flags older keys replaced by the approved LGBTQ+ tagging revision";
+    author: "Lumikeiju";
+    link: "https://github.com/lumikeiju/saarelai/blob/main/validators/lgbtq-plus/README.md";
+    baselanguage: "en";
+    min-josm-version: 19160;
+}
+
+*["lgbtq:bi"][!"lgbtq:bisexual"] {
+    throwWarning: "Replace lgbtq:bi with lgbtq:bisexual?";
+    fixChangeKey: "lgbtq:bi=>lgbtq:bisexual";
+    group: "LGBTQ+ Tagging";
+}
+
+*["lgbtq:trans"][!"lgbtq:transgender"] {
+    throwWarning: "Replace lgbtq:trans with lgbtq:transgender?";
+    fixChangeKey: "lgbtq:trans=>lgbtq:transgender";
+    group: "LGBTQ+ Tagging";
+}
+
+*["lgbtq:non_binary"][!"non_binary"] {
+    throwWarning: "Replace lgbtq:non_binary with non_binary?";
+    fixChangeKey: "lgbtq:non_binary=>non_binary";
+    group: "LGBTQ+ Tagging";
+}
+
+*["lgbtq:bi"]["lgbtq:bisexual"] {
+    throwWarning: "Compare lgbtq:bi with the existing lgbtq:bisexual before removing the old key.";
+    group: "LGBTQ+ Tagging";
+}
+
+*["lgbtq:trans"]["lgbtq:transgender"] {
+    throwWarning: "Compare lgbtq:trans with the existing lgbtq:transgender before removing the old key.";
+    group: "LGBTQ+ Tagging";
+}
+
+*["lgbtq:non_binary"]["non_binary"] {
+    throwWarning: "Compare lgbtq:non_binary with the existing non_binary before removing the old key.";
+    group: "LGBTQ+ Tagging";
+}
+
+*["lgbtq:women"] {
+    throwWarning: "lgbtq:women is deprecated. Review female and the overall lgbtq rating before replacing it.";
+    group: "LGBTQ+ Tagging";
+}
+
+*["lgbtq:men"] {
+    throwWarning: "lgbtq:men is deprecated. Review male and the overall lgbtq rating before replacing it.";
+    group: "LGBTQ+ Tagging";
+}

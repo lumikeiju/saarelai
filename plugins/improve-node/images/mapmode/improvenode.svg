@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+    SPDX-License-Identifier: CC0-1.0
+    Modified version of JOSM's Improve Way Accuracy icon.
+    https://github.com/JOSM/josm/commit/e086d24c37194e62978631e40e645f3bf1a4222f
+-->
 <svg version="1.1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
     <g fill="#fff" stroke="#007fff" stroke-dashoffset="1" stroke-linecap="round">
         <rect x="16.5" y="20.5" width="3" height="3" style="paint-order:normal" />

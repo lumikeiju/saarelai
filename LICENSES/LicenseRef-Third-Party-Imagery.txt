@@ -1,0 +1,2 @@
+The repository does not grant rights to the third-party aerial imagery in the
+Improve Node demo. The imagery provider is not identified in the recording.

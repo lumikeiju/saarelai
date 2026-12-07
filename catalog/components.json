@@ -325,6 +325,24 @@
       ]
     },
     {
+      "id": "validators/lgbtq-plus",
+      "kind": "validator",
+      "path": "validators/lgbtq-plus",
+      "validation": "josm-mapcss-validator",
+      "sourceFile": "lgbtq-plus.validator.mapcss",
+      "versionSource": {
+        "kind": "mapcss-meta",
+        "field": "version"
+      },
+      "stableFiles": [
+        {
+          "sourceKind": "file",
+          "sourcePath": "lgbtq-plus.validator.mapcss",
+          "path": "validators/lgbtq-plus/lgbtq-plus.validator.mapcss"
+        }
+      ]
+    },
+    {
       "id": "validators/public-transport",
       "kind": "validator",
       "path": "validators/public-transport",

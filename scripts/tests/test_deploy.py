@@ -25,7 +25,7 @@ class RegistryTests(unittest.TestCase):
             registry["stableRawBaseUrl"],
             "https://raw.githubusercontent.com/lumikeiju/saarelai/stable",
         )
-        self.assertEqual(len(registry["components"]), 20)
+        self.assertEqual(len(registry["components"]), 21)
         self.assertEqual(
             sum(component["kind"] == "plugin" for component in registry["components"]), 3
         )
@@ -36,7 +36,7 @@ class RegistryTests(unittest.TestCase):
             sum(component["kind"] == "style" for component in registry["components"]), 1
         )
         self.assertEqual(
-            sum(component["kind"] == "validator" for component in registry["components"]), 6
+            sum(component["kind"] == "validator" for component in registry["components"]), 7
         )
         tiger_stripes = deploy.get_component(registry, "styles/tiger-stripes")
         self.assertEqual(

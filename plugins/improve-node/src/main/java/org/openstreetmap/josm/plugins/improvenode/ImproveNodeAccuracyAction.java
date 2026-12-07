@@ -93,7 +93,7 @@ public class ImproveNodeAccuracyAction extends MapMode implements MapViewPaintab
                 tr("Improve standalone node positions"),
                 Shortcut.registerShortcut("mapmode:ImproveNode",
                         tr("Mode: {0}", tr("Improve Node")),
-                        KeyEvent.VK_N, Shortcut.DIRECT),
+                        KeyEvent.VK_UNDEFINED, Shortcut.NONE),
                 Cursor.getPredefinedCursor(Cursor.DEFAULT_CURSOR));
 
         cursorMove = ImageProvider.getCursor("crosshair", null);

@@ -6,6 +6,16 @@ All notable changes to Saarelai are documented in this file. Component changes r
 
 The format of this changelog is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-12-06
+
+### Added
+
+- Register the [LGBTQ+ Tagging validator](validators/lgbtq-plus/README.md) for independent releases.
+- Add an [offline JOSM sandbox](.agents/skills/josm-sandbox/SKILL.md) for testing local components without changing your regular profile.
+- Generate [upload-blocked test data](scripts/generate_josm_test_data.py) for every registered preset and validator.
+- Check [REUSE licensing metadata](LICENSES.md) on development branch pushes and pull requests to `main`.
+- Document [plugin license texts and artwork attribution](LICENSES.md) in the licensing guide.
+
 ## 2026-11-14
 
 ### Fixed

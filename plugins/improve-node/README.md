@@ -11,9 +11,9 @@ Build with JDK 21 using the included Gradle wrapper; the plugin's Java 21 byteco
 
 ## Usage
 
-Enable **Improve Node** mode, then click the corrected imagery position for a highlighted standalone node. The plugin moves only nodes that are not members of any parent way, so it is suited for imported point datasets such as light poles, trees, or utility assets.
+Select **Improve Node** in the map-mode toolbar. Set an optional mode shortcut in **Keyboard Shortcuts**.
 
-- Move near a standalone node to highlight it, then click where it should be moved.
+- Hover near a standalone node to highlight it, then click its corrected position. Nodes in ways cannot be moved in this mode.
 - Select one or more standalone nodes to limit the mode to that selection.
 - Hold `Shift` to keep the current highlighted node locked while aiming.
 - Hold `Ctrl` and click to add a new standalone node.
@@ -56,3 +56,5 @@ Licensed under GPL-2.0-or-later. See [LICENSE](LICENSE) and the bundled [GPL v2]
 [ImproveWay](https://github.com/JOSM/improve-way) by [András Kolesár](https://github.com/kolesar-andras).
 
 [Improve Node](https://github.com/lumikeiju/saarelai/tree/main/plugins/improve-node) by [Amy Bordenave](https://github.com/Lumikeiju).
+
+[CC0 Improve Node icon](images/mapmode/improvenode.svg) is adapted from [JOSM's Improve Way Accuracy icon](https://github.com/JOSM/josm/commit/e086d24c37194e62978631e40e645f3bf1a4222f).

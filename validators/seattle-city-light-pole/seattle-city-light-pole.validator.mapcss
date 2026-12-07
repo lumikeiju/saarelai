@@ -1,7 +1,7 @@
 meta
 {
     title: "Seattle City Light Poles";
-    version: "1.1_2026-10-11";
+    version: "1.1_2026-12-06";
     description: "Validator rules for Seattle City Light Poles data";
     author: "Lumikeiju";
     link: "https://github.com/lumikeiju/saarelai/blob/main/validators/seattle-city-light-pole/seattle-city-light-pole.validator.mapcss";
@@ -10,7 +10,7 @@ meta
 }
 
 /* Replace "STREETLIGHT=YES" with "highway=street_lamp" */
-node["STREETLIGHT"="YES"] {
+node["STREETLIGHT"="YES"][!"highway"] {
     throwError: "Replace STREETLIGHT=YES with highway=street_lamp";
     fixAdd: "highway=street_lamp";
     fixRemove: "STREETLIGHT";
@@ -18,16 +18,36 @@ node["STREETLIGHT"="YES"] {
 }
 
 /* Replace "ASSET_ID=*" with "ref=*" */
-node["ASSET_ID"] {
+node["ASSET_ID"][!"ref"] {
     throwError: "Replace ASSET_ID with ref";
     fixChangeKey: "ASSET_ID=>ref";
     group: "Seattle City Light Poles";
 }
 
 /* Replace "HEIGHT=*" (in feet) with "height=*" (in meters) */
-node["HEIGHT"] {
+node["HEIGHT" =~ /^([0-9]+([.][0-9]*)?|[.][0-9]+)$/][!"height"] {
     throwError: "Replace HEIGHT (ft) with height (m)";
     fixAdd: concat("height=", round(tag("HEIGHT") * 0.3048 * 10000) / 10000);
     fixRemove: "HEIGHT";
+    group: "Seattle City Light Poles";
+}
+
+node["STREETLIGHT"="YES"]["highway"] {
+    throwWarning: "Compare STREETLIGHT=YES with the existing highway value before replacing it.";
+    group: "Seattle City Light Poles";
+}
+
+node["ASSET_ID"]["ref"] {
+    throwWarning: "Compare ASSET_ID with the existing ref before replacing it.";
+    group: "Seattle City Light Poles";
+}
+
+node["HEIGHT"]["height"] {
+    throwWarning: "Compare HEIGHT (ft) with the existing height before replacing it.";
+    group: "Seattle City Light Poles";
+}
+
+node["HEIGHT"]["HEIGHT" !~ /^([0-9]+([.][0-9]*)?|[.][0-9]+)$/][!"height"] {
+    throwWarning: "Review HEIGHT: automatic conversion requires a number in feet.";
     group: "Seattle City Light Poles";
 }
