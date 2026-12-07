@@ -2,7 +2,11 @@
 
 All notable changes to the Seattle City Light Pole validator are documented here.
 
-## Unreleased
+## 1.1_2026-12-06
+
+- Preserve existing destination values and flag invalid heights for review.
+
+## 1.1_2026-10-11
 
 ### Changed
 
